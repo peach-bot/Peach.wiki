@@ -1,2 +1,8 @@
 # [Home](Home)
 # [Contributing](Contributing)
+  * [Moderation](Moderation)
+  * [Best Practices](Best-Practices)
+  * [Testing/Building](Testing)
+  * [FAQ](FAQ)
+# [Hosting](Hosting)
+  * [System Requirements](System-Requirements)
