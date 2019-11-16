@@ -26,3 +26,14 @@ def manifest():
             }
     return manifest
 ```
+
+Plugin functions that are to be executed on an interval are to be listed under the `chronos` key:
+
+```
+"chronos": {
+    "example_chrono": {
+        "function": "example_function", #the name of the function as a string
+        "interval": 60                  #interval in seconds
+        }
+    }
+```
