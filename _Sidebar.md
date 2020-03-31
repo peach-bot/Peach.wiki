@@ -1,4 +1,5 @@
 ### [Home](Home)
+### [Features](Features)
 ### [Contributing](Contributing)
-  * [FAQ](FAQ)
+  * [FAQ](Contributing_FAQ)
 ### [Hosting](Hosting)
