@@ -1,4 +1,4 @@
-## [Home](Home)
-## [Contributing](Contributing)
+### [Home](Home)
+### [Contributing](Contributing)
   * [FAQ](FAQ)
-## [Hosting](Hosting)
+### [Hosting](Hosting)
