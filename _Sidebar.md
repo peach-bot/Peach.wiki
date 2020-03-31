@@ -1,8 +1,4 @@
 ## [Home](Home)
 ## [Contributing](Contributing)
-  * [Writing Plugins](Writing-Plugins)
-  * [Moderation](Moderation)
-  * [Best Practices](Best-Practices)
-  * [Testing/Building](Testing)
   * [FAQ](FAQ)
 ## [Hosting](Hosting)
