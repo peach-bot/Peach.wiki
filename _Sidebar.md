@@ -6,5 +6,3 @@
   * [Testing/Building](Testing)
   * [FAQ](FAQ)
 # [Hosting](Hosting)
-  * [System Requirements](System-Requirements)
-  * [Software Requirements](Software-Requirements)
